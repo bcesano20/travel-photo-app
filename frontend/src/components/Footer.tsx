@@ -16,10 +16,10 @@ const Footer = () => {
               {/* Logo/Icon */}
               <div className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-lg">
                 <Image
-                  src="/travel-photo-logo.png"
+                  src="/travel-photo-logo.svg"
                   alt={branding.appName}
-                  width={32}
-                  height={32}
+                  width={40}
+                  height={40}
                   className="h-full w-full object-contain"
                 />
               </div>
@@ -54,7 +54,7 @@ const Footer = () => {
           <p>
             &copy; {CURRENT_YEAR} {branding.appName}. Todos los derechos reservados.
             <br />
-            Version 1.3.1
+            Version 1.4.1
           </p>
           <p> Desarrollado por Bruno Cesano</p>
         </div>

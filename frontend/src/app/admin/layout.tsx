@@ -13,7 +13,7 @@ const AdminLayout = ({ children }: PropsWithChildren) => {
 
   const handleLogout = () => {
     logout();
-    router.push(ROUTES.LOGIN);
+    router.push(ROUTES.HOME);
   };
 
   return (
