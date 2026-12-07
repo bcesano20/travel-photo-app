@@ -71,3 +71,6 @@ pnpm-debug.log*
 *.swo
 .DS_Store
 Thumbs.db
+
+.claude/skills
+CLAUDE.local.md
