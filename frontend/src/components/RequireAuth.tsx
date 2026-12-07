@@ -20,11 +20,14 @@ export default function RequireAuth({ children }: { children: React.ReactNode })
   const router = useRouter();
   const authenticated = useSyncExternalStore(subscribe, isAuthenticated, () => false);
 
+  // Read the token again here instead of using `authenticated`: on a full page
+  // load the first render still holds the server's `false`, which would send a
+  // logged-in user to the login page. Effects only run in the browser.
   useEffect(() => {
-    if (!authenticated) {
+    if (!isAuthenticated()) {
       router.replace(ROUTES.LOGIN);
     }
-  }, [authenticated, router]);
+  }, [router]);
 
   // Render nothing until we've confirmed there's a token, so protected
   // content never flashes on screen for a logged-out visitor.

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 
 import { ERROR_MESSAGES, REGEXP, ROUTES } from "@/helpers/constants";
@@ -105,6 +106,13 @@ export default function LoginPage() {
         <Button type="submit" loading={loading} className="w-full">
           Ingresar
         </Button>
+
+        <Link
+          href={ROUTES.HOME}
+          className="mt-4 block text-center text-sm text-neutral-600 hover:text-orange-600 hover:underline"
+        >
+          ← Volver al inicio
+        </Link>
       </form>
     </main>
   );

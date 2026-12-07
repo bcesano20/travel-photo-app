@@ -36,6 +36,7 @@ export const QUERY_GC_TIME_MS = 14 * 60 * 1000; // how long unused data is kept 
 export const PENDING_MEDIA_POLL_INTERVAL_MS = 3000;
 
 export const ROUTES = {
+  HOME: "/",
   LOGIN: "/login",
   ADMIN: "/admin",
   ALBUM: "/admin/albums",

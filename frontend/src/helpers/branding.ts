@@ -8,4 +8,5 @@ export const branding = {
   appUrl: "DEPLOY_URL",
   supportEmail: "brunocesano20@gmail.com",
   github: "https://github.com/bcesano20",
+  repository: "https://github.com/bcesano20/travel-photo-app",
 };
