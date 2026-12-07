@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe4f1"/><stop offset=".62" stop-color="#a9c9dd"/><stop offset="1" stop-color="#8fb6cf"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdba74"/><stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b3561"/><stop offset="1" stop-color="#0b1d3a"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".38" cy=".35" r=".75">
+      <stop offset="0" stop-color="#3b6ea5"/><stop offset=".55" stop-color="#132b52"/><stop offset="1" stop-color="#07142b"/>
+    </radialGradient>
+    <clipPath id="c"><circle cx="256" cy="256" r="236"/></clipPath>
+  </defs>
+
+  <!-- fondo -->
+  <circle cx="256" cy="256" r="248" fill="#ffffff"/>
+  <g clip-path="url(#c)">
+    <rect width="512" height="512" fill="url(#sky)"/>
+    <circle cx="150" cy="190" r="58" fill="url(#sun)" opacity=".9"/>
+    <path d="M0 400 L95 318 L150 352 L238 268 L330 360 L392 318 L512 400 V512 H0Z" fill="#7ea6c2"/>
+    <path d="M238 268 L214 292 L232 288 L246 300 L262 292Z" fill="#fff" opacity=".85"/>
+    <path d="M0 430 Q130 380 256 420 T512 412 V512 H0Z" fill="#5b88a8"/>
+  </g>
+  <circle cx="256" cy="256" r="236" fill="none" stroke="#0b1d3a" stroke-width="10"/>
+
+  <!-- trayectoria -->
+  <path d="M62 392 C92 372 128 344 122 314 C116 290 88 292 90 312 C93 336 132 330 160 300 C196 262 250 214 312 174"
+        fill="none" stroke="#f97316" stroke-width="8" stroke-linecap="round" stroke-dasharray="16 14"/>
+
+  <!-- avión -->
+  <g transform="translate(352 138) rotate(48) scale(1.05)">
+    <path d="M0,-62 C7,-62 10,-53 10,-43 L10,-16 L56,10 L56,24 L10,9 L10,31 L24,42 L24,52 L0,45 L-24,52 L-24,42 L-10,31 L-10,9 L-56,24 L-56,10 L-10,-16 L-10,-43 C-10,-53 -7,-62 0,-62Z"
+          fill="#ffffff" stroke="#0b1d3a" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M-38,10 L-10,-3 M38,10 L10,-3" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- cámara -->
+  <g transform="translate(0 6)">
+    <rect x="205" y="243" width="78" height="40" rx="12" fill="url(#body)"/>
+    <rect x="168" y="268" width="220" height="150" rx="30" fill="url(#body)"/>
+    <rect x="168" y="306" width="220" height="16" fill="#f97316"/>
+    <rect x="190" y="284" width="36" height="14" rx="5" fill="#fdba74"/>
+    <circle cx="352" cy="292" r="8" fill="#a9c9dd"/>
+    <circle cx="278" cy="343" r="60" fill="#ffffff"/>
+    <circle cx="278" cy="343" r="50" fill="#f97316"/>
+    <circle cx="278" cy="343" r="40" fill="url(#glass)"/>
+    <circle cx="278" cy="343" r="40" fill="none" stroke="#0b1d3a" stroke-width="3"/>
+    <ellipse cx="264" cy="328" rx="13" ry="9" fill="#ffffff" opacity=".7" transform="rotate(-30 264 328)"/>
+    <circle cx="294" cy="360" r="4" fill="#ffffff" opacity=".45"/>
+  </g>
+</svg>
