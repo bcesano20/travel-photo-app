@@ -7,6 +7,17 @@ import { EditAlbumModal } from "./EditAlbumModal";
 import { QueryProvider } from "./QueryProvider";
 import { ProgressBar } from "./ProgressBar";
 import Footer from "./Footer";
+import RedirectIfAuthenticated from "./RedirectIfAuthenticated";
+import { CheckIcon } from "./CheckIcon";
+import {
+  DescriptionSection,
+  FeaturesSection,
+  HeroSection,
+  HowItWorksSection,
+  LandingHeader,
+  StartTodaySection,
+  VisitorExperienceSection,
+} from "./Landing";
 
 export {
   RequireAuth,
@@ -18,4 +29,13 @@ export {
   QueryProvider,
   ProgressBar,
   Footer,
+  CheckIcon,
+  RedirectIfAuthenticated,
+  DescriptionSection,
+  FeaturesSection,
+  HeroSection,
+  HowItWorksSection,
+  VisitorExperienceSection,
+  StartTodaySection,
+  LandingHeader,
 };
